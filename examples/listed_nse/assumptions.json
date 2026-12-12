@@ -1,0 +1,35 @@
+{
+  "_note": "Listed company: history, shares, net debt, price and beta are fetched from Yahoo Finance by ticker. Any company field set to a number overrides the fetched value. Forecast drivers are YOUR assumptions; edit them.",
+  "company": {
+    "name": null,
+    "type": "listed",
+    "ticker": "HINDUNILVR.NS",
+    "data_file": null,
+    "shares_outstanding_cr": null,
+    "net_debt": null,
+    "current_share_price": null
+  },
+  "forecast": {
+    "years": 5,
+    "revenue_growth": [0.08, 0.085, 0.09, 0.085, 0.08],
+    "ebitda_margin": [0.235, 0.237, 0.239, 0.240, 0.240],
+    "da_pct_revenue": 0.019,
+    "capex_pct_revenue": 0.022,
+    "nwc_pct_incremental_revenue": 0.05,
+    "tax_rate": 0.2517
+  },
+  "wacc": {
+    "risk_free_rate": 0.070,
+    "equity_risk_premium": 0.070,
+    "beta": null,
+    "comparables": [],
+    "pre_tax_cost_of_debt": 0.080,
+    "target_debt_weight": 0.0,
+    "size_premium": 0.0,
+    "specific_risk_premium": 0.0
+  },
+  "terminal": {"perpetual_growth": 0.055, "exit_ev_ebitda_multiple": 35.0},
+  "private": {"dlom": 0.0},
+  "settings": {"mid_year_convention": true, "sensitivity_wacc_step": 0.005,
+               "sensitivity_growth_step": 0.005, "sensitivity_multiple_step": 5.0}
+}

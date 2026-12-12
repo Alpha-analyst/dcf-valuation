@@ -1,0 +1,38 @@
+{
+  "_note": "HYPOTHETICAL private company. Every number is an assumption for demonstration. Amounts in INR crore; per-share in INR.",
+  "company": {
+    "name": "Ganga Packaged Foods Pvt Ltd (hypothetical)",
+    "type": "unlisted",
+    "data_file": "historical_financials.csv",
+    "shares_outstanding_cr": 0.5,
+    "net_debt": 18.0,
+    "current_share_price": null
+  },
+  "forecast": {
+    "years": 5,
+    "revenue_growth": [0.13, 0.12, 0.11, 0.10, 0.09],
+    "ebitda_margin": [0.158, 0.160, 0.162, 0.164, 0.165],
+    "da_pct_revenue": 0.030,
+    "capex_pct_revenue": 0.052,
+    "nwc_pct_incremental_revenue": 0.12,
+    "tax_rate": 0.2517
+  },
+  "wacc": {
+    "risk_free_rate": 0.070,
+    "equity_risk_premium": 0.070,
+    "beta": null,
+    "comparables": [
+      {"name": "Listed peer A", "beta": 0.75, "debt_to_equity": 0.05},
+      {"name": "Listed peer B", "beta": 0.90, "debt_to_equity": 0.20},
+      {"name": "Listed peer C", "beta": 0.82, "debt_to_equity": 0.10}
+    ],
+    "pre_tax_cost_of_debt": 0.105,
+    "target_debt_weight": 0.20,
+    "size_premium": 0.030,
+    "specific_risk_premium": 0.020
+  },
+  "terminal": {"perpetual_growth": 0.050, "exit_ev_ebitda_multiple": 7.0},
+  "private": {"dlom": 0.20},
+  "settings": {"mid_year_convention": true, "sensitivity_wacc_step": 0.01,
+               "sensitivity_growth_step": 0.005, "sensitivity_multiple_step": 1.0}
+}
