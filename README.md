@@ -1,5 +1,7 @@
 # DCF Valuation Engine: listed and unlisted companies
 
+> This project is **Episode 6: The fog of terminal value** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-dcf-valuation), my portfolio told as a manga.
+
 A Python discounted cash flow (DCF) model that values **any company**:
 
 - **Listed** (NSE/BSE or any Yahoo Finance ticker): pulls annual financials, shares, net debt, price and beta by ticker. Every fetched number can be overridden.
